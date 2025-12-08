@@ -1,0 +1,6 @@
+WHITE = "\u001B[0m"
+RED = "\u001B[91m"
+YELLOW = "\u001B[93m"
+BLUE = "\u001B[94m"
+REVERSE ="\u001B[7m"
+RESET = "\u001B[0m"
